@@ -1,0 +1,67 @@
+{
+  "expo": {
+    "name": "Zuru",
+    "slug": "zuruapp",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "scheme": "zuruapp",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.zuru.app",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Zuru uses your location to show nearby experiences and artisans.",
+        "NSCameraUsageDescription": "Zuru uses your camera to upload photos.",
+        "NSPhotoLibraryUsageDescription": "Zuru accesses your photos to upload images.",
+        "NSMicrophoneUsageDescription": "Zuru uses your microphone for voice features."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#00ADEE"
+      },
+      "package": "com.zuru.app",
+      "permissions": [
+        "android.permission.ACCESS_FINE_LOCATION",
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.CAMERA",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.RECORD_AUDIO",
+        "android.permission.VIBRATE"
+      ]
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single",
+      "favicon": "./assets/favicon.png",
+      "backgroundColor": "#F8FAFC"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      [
+        "expo-notifications",
+        { "color": "#00ADEE" }
+      ],
+      [
+        "expo-camera",
+        { "cameraPermission": "Allow Zuru to access your camera." }
+      ],
+      [
+        "expo-location",
+        { "locationWhenInUsePermission": "Allow Zuru to use your location." }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "YOUR_EAS_PROJECT_ID"
+      }
+    }
+  }
+}
